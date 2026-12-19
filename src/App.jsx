@@ -268,7 +268,6 @@ const App = () => {
   };
 
   const timerProgress = secondsLeft / 3600; // 0 → 1
-  const timerDeg = (1 - timerProgress) * 360;
 
   // ─── Render: Auth screen ─────────────────────────────────────────────────
   if (!isAuthenticated) {
